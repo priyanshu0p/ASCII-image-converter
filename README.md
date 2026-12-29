@@ -1,4 +1,3 @@
-# ASCII-image-converter
 # 🎨 ASCII Image Converter
 
 Transform your images into stunning ASCII art using Python, Streamlit, and Pillow.
